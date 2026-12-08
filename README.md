@@ -1,0 +1,2 @@
+# kodi-privacy
+privacy page
